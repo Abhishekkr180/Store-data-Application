@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Data Table</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#AFECE7] min-h-screen p-20">
+
+  <div class="max-w-xl mx-auto bg-[#E8D7F1] p-6 rounded-lg shadow-md">
+    <h2 class="text-2xl font-bold mb-4">Enter Your Details</h2>
+    <div class="flex flex-col gap-4 mb-4">
+      <div class="flex flex-col gap-1 ">
+        <h2 class="font-semibold ">Your Name</h2>
+          <input id="name" type="text" placeholder="Enter your name" class="border p-2 rounded hover:border-yellow-400" required/>
+      </div>
+      <div class="flex flex-col gap-1 ">
+          <h2 class="font-semibold">Your Email</h2>
+          <input id="email" type="email" placeholder="Enter you email" class="border p-2 rounded hover:border-yellow-400" required/>
+      </div>
+      <div class="flex flex-col gap-1 ">
+          <h2 class="font-semibold"> Your Password</h2>
+          <input id="password" type="password" placeholder="Enter you Password" class="border p-2 rounded hover:border-yellow-400" required/>
+      </div>
+      <div class="flex flex-col gap-1 ">
+          <h2 class="font-semibold"> Your Gender</h2>  
+          <select name="gender" id="gender" type="text" placeholder="Enter your gender" class="border p-2 rounded hover:border-yellow-400 text-gray-600 border-black"  required>
+              <div class="">
+                  <option class="bg-[#E8D7F1]" selected disabled>Enter your gender</option>
+                  <option  class="bg-[#E8D7F1]" value="Female">Female</option>
+                  <option class="bg-[#E8D7F1]" value="Male">Male</option>
+                  <option class="bg-[#E8D7F1]"   value="Other">Other</option>
+              </div>
+          </select>
+      </div>    
+    </div>
+    <div class="text-center">
+        <button onclick="addData()" class="bg-blue-600 hover:bg-blue-400 text-white font-semibold px-4 py-2 rounded"> Submit </button>
+
+        <button class="bg-blue-600 hover:bg-blue-400 text-white font-semibold px-4 py-2 rounded"><a href="dataTable.html"> Get Data</a></button>
+    </div>
+  </div>
+  <script src="page.js"></script>
+</body>
+</html>
+
